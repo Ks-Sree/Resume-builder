@@ -1,70 +1,6 @@
 {
   "all-resumes": [
     {
-      "id": "f5ca",
-      "profesionalData": {
-        "name": "SREE",
-        "jobTitle": "web developer",
-        "location": "kerala",
-        "email": "sree192003@gmail.com",
-        "phone": "6667777555",
-        "gitHub": "sree192003@gmail.com",
-        "linkedIn": "sree192003@gmail.com",
-        "portfolio": "sree192003@gmail.com"
-      },
-      "educationData": {
-        "course": "ffhghg",
-        "college": "hghjbjhb",
-        "university": "ghbjbhj",
-        "year": "hjbjhjh"
-      },
-      "experience": {
-        "jobRole": "ghgjhj",
-        "company": "hjjhhjbhj",
-        "jobLocation": "vghvhbhjbnmnbb",
-        "duration": "bnvnv"
-      },
-      "skill": [
-        "CSS",
-        "JAVASCRIPT",
-        "REACT",
-        "MONGODB"
-      ],
-      "summary": "nnkjnkjnkjn,njhbghhgjhkjnkjnhgvghfygjhjnjn"
-    },
-    {
-      "id": "25a7",
-      "profesionalData": {
-        "name": "Sreelakshmi",
-        "jobTitle": "web developer",
-        "location": "kerala",
-        "email": "sree192003@gmail.com",
-        "phone": "1234443331",
-        "gitHub": "sree@github",
-        "linkedIn": "sree@linkedin",
-        "portfolio": "sree@portfolio"
-      },
-      "educationData": {
-        "course": "B.Tech",
-        "college": "Thejus Engineering College",
-        "university": "APJK TECHNICAL UNIVERSITY",
-        "year": "2025"
-      },
-      "experience": {
-        "jobRole": "Mearn ",
-        "company": "Luminar",
-        "jobLocation": "Kakkanad",
-        "duration": "6 Months"
-      },
-      "skill": [
-        "HTML",
-        "CSS",
-        "JAVASCRIPT",
-        "REACT"
-      ],
-      "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum"
-    },
-    {
       "id": "2051",
       "profesionalData": {
         "name": "Sreelakshmi",
@@ -159,6 +95,68 @@
         "REACT"
       ],
       "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum"
+    },
+    {
+      "id": "517e",
+      "profesionalData": {
+        "name": "Sreelakshmi",
+        "jobTitle": "web developer",
+        "location": "kerala",
+        "email": "sree192003@gmail.com",
+        "phone": "1234443331",
+        "gitHub": "sree@github",
+        "linkedIn": "linkedin.sree",
+        "portfolio": "sree@portfolio"
+      },
+      "educationData": {
+        "course": "B.Tech",
+        "college": "Thejus Engineering College",
+        "university": "APJK TECHNICAL UNIVERSITY",
+        "year": "6 months"
+      },
+      "experience": {
+        "jobRole": "Mearn ",
+        "company": "Luminar",
+        "jobLocation": "kerala",
+        "duration": "6 Months"
+      },
+      "skill": [
+        "HTML",
+        "CSS",
+        "JAVASCRIPT"
+      ],
+      "summary": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.\"\n\n"
+    },
+    {
+      "id": "18c8",
+      "profesionalData": {
+        "name": "SREE",
+        "jobTitle": "SREE",
+        "location": "kerala",
+        "email": "SREE",
+        "phone": "SREE",
+        "gitHub": "SREE",
+        "linkedIn": "SREE",
+        "portfolio": "SREE"
+      },
+      "educationData": {
+        "course": "SREE",
+        "college": "SREE",
+        "university": "SREE",
+        "year": "SREE"
+      },
+      "experience": {
+        "jobRole": "SREE",
+        "company": "SREE",
+        "jobLocation": "SREE",
+        "duration": "SREE"
+      },
+      "skill": [
+        "HTML",
+        "CSS",
+        "JAVASCRIPT"
+      ],
+      "summary": "SREESREESREESREESREE"
     }
   ]
 }
